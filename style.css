@@ -1,0 +1,11 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.btn-grow:hover {
+  transform: scale(1.05); /* Increases size by 10% */
+  transition: transform 0.2s ease-in-out;
+}
+
